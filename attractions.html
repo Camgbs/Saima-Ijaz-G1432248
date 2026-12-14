@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attractions | Discover Edinburgh</title>
+    <meta
+      name="description"
+      content="Search six Edinburgh attractions by interest or neighbourhood and save your favourites."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Attractions | Discover Edinburgh" />
+    <meta
+      property="og:description"
+      content="Search six Edinburgh attractions by interest or neighbourhood and save your favourites."
+    />
+    <meta property="og:image" content="images/castle.webp" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <script defer src="js/places.js"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body data-page="attractions">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">Edinburgh<span>City Guide</span></a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="attractions.html" aria-current="page">Attractions</a>
+          <a href="favourites.html">Favourites <span class="total">0</span></a>
+          <a href="about.html">About Edinburgh</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="intro">
+        <h1>Explore attractions</h1>
+        <p>Choose an interest or search by name, area or keyword.</p>
+      </div>
+      <div class="filters">
+        <label
+          >Search attractions<input
+            id="search"
+            type="search"
+            placeholder="Try museum or Old Town"
+        /></label>
+        <label
+          >Category<select id="category">
+            <option value="">All categories</option>
+          </select></label
+        ><button id="reset">Reset filters</button>
+      </div>
+      <p id="results" role="status"></p>
+      <div class="grid" id="places"></div>
+      <noscript
+        >Enable JavaScript to browse and save attractions in this
+        guide.</noscript
+      >
+      <template id="place-template">
+        <article class="card">
+          <img width="640" height="400" loading="lazy" alt="" />
+          <div class="card-body">
+            <p class="meta"></p>
+            <h2></h2>
+            <p class="description"></p>
+            <div class="actions">
+              <button class="details" aria-expanded="false">View details</button
+              ><button class="save"></button>
+            </div>
+            <div class="panel" hidden>
+              <p></p>
+              <a>Official visitor information</a>
+            </div>
+          </div>
+        </article>
+      </template>
+      <p id="notice" role="status"></p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="about.html">About the city</a
+        ><a href="about.html#credits">Photo credits</a>
+      </div>
+      <p class="footer-bottom">
+        © <span id="footer-year">2026</span> Student project by Saima Ijaz,
+        Edinburgh City Guide CPU4104 – Web Development Developed as a university
+        coursework.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Discover Edinburgh</title>
+    <meta
+      name="description"
+      content="Plan your first visit to Edinburgh with six places to explore, from Castle Rock to the Royal Botanic Garden."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Discover Edinburgh" />
+    <meta
+      property="og:description"
+      content="Plan your first visit to Edinburgh with six places to explore, from Castle Rock to the Royal Botanic Garden."
+    />
+    <meta property="og:image" content="images/castle.webp" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <script defer src="js/places.js"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body data-page="index">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">Edinburgh<span>City Guide</span></a>
+        <nav aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="attractions.html">Attractions</a>
+          <a href="favourites.html">Favourites <span class="total">0</span></a>
+          <a href="about.html">About Edinburgh</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <section class="main-banner">
+        <div class="main-banner-copy">
+          <p class="eyebrow">Scotland</p>
+          <h1>Discover<br /><em>Edinburgh.</em></h1>
+          <p>
+            Explore six places in Edinburgh and save the ones you want to visit.
+          </p>
+          <a class="primary" href="attractions.html">Explore attractions</a>
+        </div>
+        <figure>
+          <img
+            src="images/castle.webp"
+            alt="Edinburgh Castle rising above Castle Rock"
+            width="900"
+            height="620"
+          />
+          <figcaption>Castle Rock, Old Town</figcaption>
+        </figure>
+      </section>
+      <section aria-labelledby="featured">
+        <div class="section-title">
+          <h2 id="featured">Three places to start</h2>
+          <a href="attractions.html">See all six places</a>
+        </div>
+        <div class="grid" id="places"></div>
+        <noscript
+          >Enable JavaScript to browse and save attractions in this
+          guide.</noscript
+        >
+        <template id="place-template">
+          <article class="card">
+            <img width="640" height="400" loading="lazy" alt="" />
+            <div class="card-body">
+              <p class="meta"></p>
+              <h3></h3>
+              <p class="description"></p>
+              <div class="actions">
+                <button class="details" aria-expanded="false">
+                  View details</button
+                ><button class="save"></button>
+              </div>
+              <div class="panel" hidden>
+                <p></p>
+                <a>Official visitor information</a>
+              </div>
+            </div>
+          </article>
+        </template>
+      </section>
+      <p id="notice" role="status"></p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="about.html">About the city</a
+        ><a href="about.html#credits">Photo credits</a>
+      </div>
+      <p class="footer-bottom">
+        © <span id="footer-year">2026</span> Student project by Saima Ijaz,
+        Edinburgh City Guide CPU4104 – Web Development Developed as a university
+        coursework.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attractions listing wireframes</title>
+    <style>
+      body {
+        font:
+          1rem/1.5 system-ui,
+          sans-serif;
+        color: #23383a;
+        margin: 4%;
+      }
+      main {
+        display: flex;
+        gap: 2rem;
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+      section {
+        border: 2px solid #657273;
+        padding: 1rem;
+        max-width: 100%;
+      }
+      .box,
+      article {
+        border: 1px solid #788884;
+        padding: 0.75rem;
+        margin: 0.5rem 0;
+        background: #edf1ed;
+      }
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+      article {
+        flex: 1;
+        min-width: 7rem;
+        background: white;
+      }
+      article b {
+        display: block;
+        background: #d1ddda;
+        text-align: center;
+        padding: 1.3rem 0.5rem;
+      }
+      h2 {
+        margin-top: 0;
+      }
+      p {
+        max-width: 65ch;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Attractions listing wireframes</h1>
+    <p>
+      Trace a museum search from the controls to the save button. Shared navigation takes the
+      visitor to Favourites.
+    </p>
+    <main>
+      <section>
+        <h2>Mobile</h2>
+        <div class="box">Guide title<br />Wrapping navigation, Favourites total</div>
+        <div class="box">Page heading and introduction</div>
+        <div class="box">Search box<br />Category selector<br />Reset filters</div>
+        <p>Matching places count</p>
+        <article>
+          <b>Attraction photo</b>Category and area<br />Place name and description<br />View
+          details, Save<br />Expanded visitor information
+        </article>
+        <div class="box">Next card below</div>
+        <div class="box">Footer and credits</div>
+      </section>
+      <section>
+        <h2>Desktop</h2>
+        <div class="box">Guide title, Main navigation and Favourites total</div>
+        <div class="box">Page heading and introduction</div>
+        <div class="box">Search box, Category selector, Reset filters</div>
+        <p>Matching places count</p>
+        <div class="cards">
+          <article><b>Photo</b>Area and category<br />Title and summary<br />Details, Save</article>
+          <article><b>Photo</b>Area and category<br />Title and summary<br />Details, Save</article>
+          <article><b>Photo</b>Area and category<br />Title and summary<br />Details, Save</article>
+        </div>
+        <div class="box">Second row of attractions</div>
+        <div class="box">Footer and credits</div>
+      </section>
+    </main>
+  </body>
+</html>
